@@ -30,7 +30,7 @@ Changed the email id of customer
 Before edit:
 ![](https://github.com/bharaniy/CustomerDataManagement/blob/master/Documentation/edit-cust.PNG)
 After edit:
-https://github.com/bharaniy/CustomerDataManagement/blob/master/Documentation/edit-after.PNG
+![](https://github.com/bharaniy/CustomerDataManagement/blob/master/Documentation/edit-after.PNG)
 Update is reflected in Database:
 ![](https://github.com/bharaniy/CustomerDataManagement/blob/master/Documentation/mongodbedit.PNG)
 
