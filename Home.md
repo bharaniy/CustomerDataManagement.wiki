@@ -2,17 +2,22 @@
 # Introduction to MEAN Application Development using Mongo DB, Node and Angular
 By Bharani Yellanki(class id = 27) and NagaBabu Chilkuri(class id = 4)
 
-Table of Contents:
-
-* Introduction
-* Components
-* Output
 
 ## Introduction:
 
 The objective is to create a web application using MEAN technology to create a Customer Data Management System, and to perform CRUD operations on customer's data.
 
-## Components:
+## Design/Implementation:
+
+This are the following technologies/tools used in this project. 
+* **WebStorm IDE**
+*  **npm**
+*  **Node**
+*  **Angular**
+*  **Expressjs**
+*  **Mongodb**
+
+
 To achieve the above, we have created create, edit, detail and home components:
 
 ### Create Component:
